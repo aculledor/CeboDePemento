@@ -3,8 +3,9 @@
 ## Instrucciones vigentes de agentes
 
 Aplicar [AGENTS.md](../AGENTS.md), con [CLAUDE.md](../CLAUDE.md) como referencia
-única para Claude Code. La autonomía de herramientas se aplica a coordinación,
-implementación, revisión y futuros servicios; no altera permisos de publicación,
+única para Claude Code. La [guía local de autonomía](AUTONOMIA_AGENTES.md) concreta
+encargos, evidencias y límites operativos. La autonomía de herramientas se aplica
+a coordinación, implementación, revisión y futuros servicios; no altera permisos de publicación,
 contratos del motor, candidatos, promoción humana DEV→PROD ni datos privados.
 La incorporación documental se coordina en Cebo #3 y Casa #53 después de resolver
 la revisión de Casa #52; no se modifica ese candidato. Los apartados históricos

@@ -1,3 +1,10 @@
+> **Instrucciones vigentes de agentes:** aplicar [AGENTS.md](../AGENTS.md), con
+> [CLAUDE.md](../CLAUDE.md) como referencia única, y la
+> [guía local de autonomía](AUTONOMIA_AGENTES.md). Las herramientas ordinarias
+> están autorizadas dentro del encargo; los procedimientos de este documento
+> conservan sus autorizaciones locales de instalación, administración y despliegue.
+> Este enlace no acredita acceso SSH ni cambia los contratos SpecOps/backup.
+
 **SpecOps #3 (preparado, no activado):** [productor, aprobación única y transición](SPECOPS.md). Los procedimientos legacy de abajo son históricos para instalaciones sin SpecOps; no reactivar su actualizador tras la transición.
 
 **Backup diario tras promoción SpecOps (#8):** [selección del digest realmente

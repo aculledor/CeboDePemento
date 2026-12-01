@@ -1,8 +1,9 @@
 # Cebo de Pemento · v0.1.0
 
 **Trabajo de agentes:** [AGENTS.md](AGENTS.md) es la referencia común de ChatGPT,
-Codex y Claude Code; [CLAUDE.md](CLAUDE.md) remite a ella. Aplica la decisión del
-propietario en [Casa #53](https://github.com/aculledor/servidor-casa/issues/53) y
+Codex y Claude Code; [CLAUDE.md](CLAUDE.md) remite a ella. La
+[guía operativa de autonomía](docs/AUTONOMIA_AGENTES.md) concreta su aplicación.
+Aplica la decisión del propietario en [Casa #53](https://github.com/aculledor/servidor-casa/issues/53) y
 [Cebo #3](https://github.com/aculledor/CeboDePemento/issues/3), con herramientas
 ordinarias autorizadas dentro del encargo, independencia de revisión y controles
 operativos vigentes. No concede merge, publicación, despliegue o root implícitos.

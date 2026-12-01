@@ -29,6 +29,8 @@ React/TypeScript/Vite, Fastify, SQLite/Drizzle, workspace Node 24. Consultar
 [README.md](README.md), [API](docs/API.md), [SpecOps](docs/SPECOPS.md) y, para
 operación, [NUC](docs/NUC.md) y [backup SpecOps](docs/SPECOPS_BACKUP.md).
 Los inventarios y evidencias fechados no son telemetría ni prueban despliegue actual.
+La [guía local de autonomía](docs/AUTONOMIA_AGENTES.md) concreta encargos, revisión
+y operación; la política completa se mantiene únicamente en este AGENTS.
 
 La [guía transversal de Servidor Casa](https://github.com/aculledor/servidor-casa/blob/3c1e298c3d8980d86321f7cea8029d4346087673/docs/AUTONOMIA_AGENTES.md)
 registra la preparación documental coordinada en #53, pendiente de incorporación
@@ -50,8 +52,9 @@ este AGENTS, con el núcleo completo del propietario.
   para cambios de despliegue. Ajustar validación al delta; no repetir ensayos
   acreditados sin un cambio relevante ni inventar resultados de CI/NUC.
 - Las pruebas usan bases, fotos, cuentas, certificados y registros sintéticos
-  separados. El presupuesto adicional de IA es 0 €; no iniciar servicios de pago.
-  Las herramientas disponibles no conceden por sí solas nuevos privilegios o acceso.
+  separados. El presupuesto adicional de IA es 0 €; usar los recursos ya
+  autorizados y conservar las decisiones de gasto vigentes. Las herramientas
+  disponibles no conceden por sí solas nuevos privilegios o acceso.
 
 ## Datos, seguridad y operación que se conservan
 
@@ -70,7 +73,9 @@ este AGENTS, con el núcleo completo del propietario.
   nombres/IDs de volúmenes o datos para pasar una prueba. Un rollback de imagen
   no garantiza revertir una migración ni autoriza restaurar datos antiguos.
 - No ejecutar down/prune, borrar volúmenes/datos ni hacer cambios masivos de
-  permisos. Conservar guardias, recursos/slice, CA offline y separación DEV/PROD.
+  permisos sobre la instalación real o datos persistentes. La limpieza de recursos
+  temporales propios de un ensayo conserva su alcance autorizado y sus guardias.
+  Conservar guardias, recursos/slice, CA offline y separación DEV/PROD.
   SSH/Tailscale, Docker del host, firewall, DNS/AdGuard, router, montajes/HDD y
   servicios ajenos siguen bajo sus controles y autorización operativa específica.
 - El acceso GitHub no acredita SSH efectivo ni permiso de instalar ejecutores
