@@ -1,5 +1,16 @@
 # SpecOps: CI/CD de candidatos y promoción única
 
+## Instrucciones vigentes de agentes
+
+Aplicar [AGENTS.md](../AGENTS.md), con [CLAUDE.md](../CLAUDE.md) como referencia
+única para Claude Code. La autonomía de herramientas se aplica a coordinación,
+implementación, revisión y futuros servicios; no altera permisos de publicación,
+contratos del motor, candidatos, promoción humana DEV→PROD ni datos privados.
+La incorporación documental se coordina en Cebo #3 y Casa #53 después de resolver
+la revisión de Casa #52; no se modifica ese candidato. Los apartados históricos
+que siguen conservan sus evidencias y alcances, sin convertirse en vetos generales
+de terminal, edición o pruebas en contextos autorizados.
+
 Implementa #3 sobre el árbol de PR #2 `f3b82157` (ya integrado por dirección en main `d2b5760f`; no se ha fusionado desde este trabajo). Contrato central: servidor-casa #34 `ba94a64`, ADR-004 por blob/retención90d y productores/extensión de recibo PROD de [servidor-casa #35](https://github.com/aculledor/servidor-casa/pull/35). No accede al NUC ni cambia ese PR. DEV y PROD residen permanentemente en el NUC una vez instalado el bootstrap revisado.
 
 ## Push → DEV, sin permisos de publicación en código del PR

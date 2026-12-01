@@ -1,5 +1,12 @@
 # Cebo de Pemento · v0.1.0
 
+**Trabajo de agentes:** [AGENTS.md](AGENTS.md) es la referencia común de ChatGPT,
+Codex y Claude Code; [CLAUDE.md](CLAUDE.md) remite a ella. Aplica la decisión del
+propietario en [Casa #53](https://github.com/aculledor/servidor-casa/issues/53) y
+[Cebo #3](https://github.com/aculledor/CeboDePemento/issues/3), con herramientas
+ordinarias autorizadas dentro del encargo, independencia de revisión y controles
+operativos vigentes. No concede merge, publicación, despliegue o root implícitos.
+
 **DEV/CI revisado:** [aislamiento, permisos mínimos, TLS offline restringido y bootstrap pendiente](deploy/dev/README.md). En PR solo validación sin publicación; el job separado de main reutiliza el OCI probado. El productor del issue #3 y su promoción única están implementados pero desactivados hasta aceptación: [contrato, CI y transición](docs/SPECOPS.md).
 
 Aplicación de pesca **online**, mobile first, en gallego y castellano. React/TypeScript/Vite, Fastify, SQLite y Drizzle. Incluye acceso por invitación, catálogo editable, fotografías, sesiones y lotes, propuestas para otro usuario, ligas simples/personalizadas, clasificaciones versionadas, estadísticas y mapa con zonas.
